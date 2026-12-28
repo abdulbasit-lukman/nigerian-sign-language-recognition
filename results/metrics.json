@@ -1,0 +1,214 @@
+{
+  "dataset_rows": 14993,
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "_"
+  ],
+  "split": {
+    "train": 10495,
+    "val": 2249,
+    "test": 2249
+  },
+  "models": {
+    "Logistic Regression": {
+      "val_accuracy": 0.9831,
+      "val_macro_f1": 0.9792,
+      "test_accuracy": 0.9813,
+      "test_macro_f1": 0.9796
+    },
+    "SVM (RBF)": {
+      "val_accuracy": 0.9929,
+      "val_macro_f1": 0.9909,
+      "test_accuracy": 0.9924,
+      "test_macro_f1": 0.9916
+    },
+    "Random Forest": {
+      "val_accuracy": 0.9853,
+      "val_macro_f1": 0.9813,
+      "test_accuracy": 0.9867,
+      "test_macro_f1": 0.9849
+    },
+    "Hist Gradient Boosting": {
+      "val_accuracy": 0.9822,
+      "val_macro_f1": 0.9794,
+      "test_accuracy": 0.984,
+      "test_macro_f1": 0.9795
+    }
+  },
+  "best_model_by_val_macro_f1": "SVM (RBF)",
+  "best_test_per_class": {
+    "A": {
+      "precision": 0.9892,
+      "recall": 1.0,
+      "f1-score": 0.9946,
+      "support": 92.0
+    },
+    "B": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 93.0
+    },
+    "C": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 93.0
+    },
+    "D": {
+      "precision": 0.9588,
+      "recall": 1.0,
+      "f1-score": 0.9789,
+      "support": 93.0
+    },
+    "E": {
+      "precision": 0.9787,
+      "recall": 0.9892,
+      "f1-score": 0.984,
+      "support": 93.0
+    },
+    "F": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 93.0
+    },
+    "G": {
+      "precision": 0.9894,
+      "recall": 1.0,
+      "f1-score": 0.9947,
+      "support": 93.0
+    },
+    "H": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 94.0
+    },
+    "I": {
+      "precision": 0.9894,
+      "recall": 1.0,
+      "f1-score": 0.9947,
+      "support": 93.0
+    },
+    "K": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 93.0
+    },
+    "L": {
+      "precision": 0.9894,
+      "recall": 1.0,
+      "f1-score": 0.9947,
+      "support": 93.0
+    },
+    "M": {
+      "precision": 0.9677,
+      "recall": 0.9677,
+      "f1-score": 0.9677,
+      "support": 93.0
+    },
+    "N": {
+      "precision": 0.9778,
+      "recall": 0.9462,
+      "f1-score": 0.9617,
+      "support": 93.0
+    },
+    "O": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 93.0
+    },
+    "P": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 93.0
+    },
+    "Q": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 94.0
+    },
+    "R": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 93.0
+    },
+    "S": {
+      "precision": 1.0,
+      "recall": 0.9785,
+      "f1-score": 0.9891,
+      "support": 93.0
+    },
+    "T": {
+      "precision": 1.0,
+      "recall": 0.9892,
+      "f1-score": 0.9946,
+      "support": 93.0
+    },
+    "U": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 94.0
+    },
+    "V": {
+      "precision": 0.9894,
+      "recall": 1.0,
+      "f1-score": 0.9947,
+      "support": 93.0
+    },
+    "W": {
+      "precision": 1.0,
+      "recall": 0.9892,
+      "f1-score": 0.9946,
+      "support": 93.0
+    },
+    "X": {
+      "precision": 1.0,
+      "recall": 0.9785,
+      "f1-score": 0.9891,
+      "support": 93.0
+    },
+    "Y": {
+      "precision": 1.0,
+      "recall": 0.9785,
+      "f1-score": 0.9891,
+      "support": 93.0
+    },
+    "_": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.9677,
+      "support": 15.0
+    }
+  }
+}
