@@ -1,6 +1,4 @@
-# Defence notes — NSL alphabet recognition
-
-Plain-language explanations so Abdul can defend this project if asked.
+# Design notes
 
 - **What are hand landmarks?** 21 (x, y, z) points on the hand (wrist, knuckles,
   fingertips) from a hand-tracking model such as MediaPipe. Using landmarks

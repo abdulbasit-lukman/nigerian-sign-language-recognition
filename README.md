@@ -112,7 +112,7 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python train.py
 ```
 
-## What I learned
+## Key takeaways
 
 Landmark features make static handshape classification a small, fast classical
 ML problem — an SVM beat tree ensembles and logistic regression. The harder
